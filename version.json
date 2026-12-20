@@ -1,1 +1,1 @@
-{"version": "1.6.1", "notes": "Glas-Feinheiten in den Einstellungen: Unschärfe, Glasdichte, Farbstärke, Glanzkante, Farbwolken, Bildhelligkeit", "sha256": "e6e4f04ff52871173d989ddd8548101a5b5575f879e23422b2a68767d2210c8f"}
+{"version": "1.6.2", "notes": "Fix: Glas-Regler wirken jetzt sichtbar (auch im Einstellungsfenster), Vorschau beim Ziehen", "sha256": "5fc74ad5f0d40e37385f9d31d861b1bb7a47da82bb902c79ee9b28ba7228e827"}
