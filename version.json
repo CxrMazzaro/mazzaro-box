@@ -1,1 +1,1 @@
-{"version": "1.6.2", "notes": "Fix: Glas-Regler wirken jetzt sichtbar (auch im Einstellungsfenster), Vorschau beim Ziehen", "sha256": "5fc74ad5f0d40e37385f9d31d861b1bb7a47da82bb902c79ee9b28ba7228e827"}
+{"version": "1.6.3", "notes": "Update-Fix: Aktualisieren klappt auch direkt nach einer Veröffentlichung (GitHub-Zwischenspeicher umgangen)", "sha256": "d824d998552385b0436a7be9de2bc0bf7eff796f957202d4dee05f2238902d7b"}
