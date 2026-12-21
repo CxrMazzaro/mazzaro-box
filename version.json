@@ -1,1 +1,1 @@
-{"version": "1.8.0", "notes": "Sicherheit: App-Sperre (verschlüsselte Daten), Wartezeit nach Fehlversuchen, Bereich Sicherheit in den Einstellungen, Sicherheits-Check. .mazzaro-Dateien lassen sich in Mazzaro öffnen, bearbeiten und verschlüsselt speichern. Bitdefender und Proton VPN entfernt.", "sha256": "63de3e2f6f88c8a23ad57d6a3d0c091a9e6b292dbf5ebff15e9a72534e075bcf"}
+{"version": "1.8.1", "notes": "Sperrbildschirm überarbeitet: verdeckt jetzt die ganze App und sieht im Glas-Design wie Glas aus.", "sha256": "900e0f7f39bb44f7d664f2aada24612123b9a622bdfdc493153092df69216154"}
