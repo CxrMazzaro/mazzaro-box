@@ -1,1 +1,1 @@
-{"version": "1.8.2", "notes": "Glas-Design: Dialoge und Hinweis-Meldungen sind jetzt auch echtes Glas.", "sha256": "2d0c71b74971685cf135a51b0cfcb49c821e87cdf980afcf5ce7b4610d1a1e14"}
+{"version": "1.8.3", "notes": "Sperrbildschirm beim Start jetzt im gewählten Design (auch Glas). Die Frage nach der Desktop-Verknüpfung kommt nicht mehr ständig, hat jetzt einen Text und fragt nie, wenn die Verknüpfung schon da ist.", "sha256": "6a03630d13f546e8bb104cae8a7bb1c6382945fa4068c8d6f636cda5f8652914"}
