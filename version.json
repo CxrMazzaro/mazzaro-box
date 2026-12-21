@@ -1,1 +1,1 @@
-{"version": "1.8.3", "notes": "Sperrbildschirm beim Start jetzt im gewählten Design (auch Glas). Die Frage nach der Desktop-Verknüpfung kommt nicht mehr ständig, hat jetzt einen Text und fragt nie, wenn die Verknüpfung schon da ist.", "sha256": "6a03630d13f546e8bb104cae8a7bb1c6382945fa4068c8d6f636cda5f8652914"}
+{"version": "1.8.4", "notes": "Sperrbildschirm zeigt jetzt dein Hintergrundbild wie überall sonst (abschaltbar unter Einstellungen, Sicherheit).", "sha256": "6983a4cae5808d757dffb44c29c89393666648097f0e457e2714055dbef9230d"}
