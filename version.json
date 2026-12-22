@@ -1,1 +1,1 @@
-{"version": "1.10.0", "notes": "Edge-Erweiterung: Zugangsdaten aus dem Passwort-Manager auf Webseiten ausfüllen. Die App fragt immer erst nach (bei gesperrtem Tresor zuerst das Passwort-Fenster). Einrichten unter Einstellungen, Sicherheit, Browser (Edge).", "sha256": "c7366915f63b878a16e5190227a3bfed358e602e951fc2b918f4fcdd5a706e37"}
+{"version": "1.10.1", "notes": "Reparatur: Update läuft wieder durch. Die Edge-Erweiterung wird jetzt von der App selbst entpackt.", "sha256": "3f95c6c261c7bc69ee1548187205bfa06591eaf2e4faa452281d12f43fd12b78"}
